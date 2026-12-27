@@ -1,0 +1,90 @@
+
+.recent-incidents {
+  background-color: rgb(70, 72, 91);
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.recent-incidents-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.recent-incidents-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+}
+
+.recent-incidents-description {
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+  margin-top: 4px;
+}
+
+.recent-incidents-view-all {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+}
+
+.recent-incidents-view-all:hover {
+  color: #828282;
+}
+
+.recent-incidents-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.recent-incidents-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.recent-incidents-table th {
+  padding: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  white-space: nowrap;
+}
+
+.recent-incidents-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.recent-incidents-name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+}
+
+.recent-incidents-name:hover {
+  color: #828282;
+}
+
+.recent-incidents-id {
+  font-size: 10px;
+  color: rgb(185, 185, 187);
+}
+
+.recent-incidents-date {
+  color: rgb(255, 255, 255);
+}
+
+@media (max-width: 700px) {
+  .recent-incidents {
+    padding: 16px;
+  }
+}

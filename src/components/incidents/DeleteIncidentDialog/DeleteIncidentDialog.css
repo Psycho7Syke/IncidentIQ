@@ -1,0 +1,58 @@
+.delete-incident-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.delete-incident-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.delete-incident-details strong {
+  color: var(--color-text-primary);
+  font-size: 13px;
+}
+
+.delete-incident-details span {
+  color: var(--color-text-secondary);
+}
+
+.delete-incident-warning {
+  color: var(--color-danger);
+  font-size: 13px;
+}
+
+.delete-incident-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.delete-incident-actions button {
+  padding: 9px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.delete-incident-cancel {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.delete-incident-confirm {
+  background-color: var(--color-danger);
+  color: white;
+  border-color: var(--color-danger) !important;
+}
+
+.delete-incident-confirm:hover {
+  background-color: #b91c1c;
+}

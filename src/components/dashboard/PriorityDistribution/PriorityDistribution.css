@@ -1,0 +1,28 @@
+
+.priority-distribution {
+  background-color: rgb(70, 72, 91) ;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.priority-distribution-header {
+  margin-bottom: 12px;
+}
+
+.priority-distribution-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+}
+
+.priority-distribution-description {
+  font-size: 13px;
+  color: rgb(255, 255, 255);
+  margin-top: 4px;
+}
+
+.priority-distribution-content {
+  height: 260px;
+}

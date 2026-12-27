@@ -1,0 +1,17 @@
+
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-layout-main {
+  margin-left: 250px;
+  padding-top: 82px;
+  min-width: 0;
+}
+
+.app-layout-content {
+  padding: 28px 32px;
+  max-width: 1600px;
+  margin: 0 auto;
+  background: rgb(179, 171, 171);
+}

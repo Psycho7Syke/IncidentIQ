@@ -1,0 +1,29 @@
+.incidents-page {
+  width: 100%;
+}
+
+.incidents-results {
+  padding: 12px 18px;
+  background-color: rgb(70, 72, 91);
+  border: 1px solid rgb(0, 0, 0);
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  color: rgb(255, 255, 255);
+  font-size: 13px;
+}
+
+.incidents-create-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(70, 72, 91);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.incidents-create-button:hover {
+  background-color: #1d4ed8;
+}

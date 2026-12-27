@@ -1,0 +1,77 @@
+.incident-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background-color: rgb(70, 72, 91);
+  border: 1px solid rgb(0, 0, 0);
+  border-top: none;
+}
+
+.incident-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.incident-table th {
+  padding: 14px 18px;
+  background-color: rgb(70, 72, 91);
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.incident-table td {
+  padding: 16px 18px;
+  border-top: 1px solid #e2e8f0;
+  color: rgb(255, 255, 255);
+}
+
+.incident-table-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.incident-table-id {
+  color: rgb(147, 147, 149);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.incident-table-title {
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+}
+
+.incident-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.incident-table-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  background-color: transparent;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  color: #64748b;
+  background: rgb(179, 171, 171);
+}
+
+.incident-table-actions button:hover {
+  background-color: #ffffff;
+  color: #2563eb;
+}
+
+@media (max-width: 768px) {
+
+  .incident-table th,
+  .incident-table td {
+    padding: 12px;
+  }
+}

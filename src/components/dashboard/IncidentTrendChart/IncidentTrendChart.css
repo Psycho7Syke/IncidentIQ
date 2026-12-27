@@ -1,0 +1,29 @@
+
+.incident-trend-chart {
+  background-color: rgb(70, 72, 91) ;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.incident-trend-chart-header {
+  margin-bottom: 20px;
+}
+
+.incident-trend-chart-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+}
+
+.incident-trend-chart-description {
+  font-size: 13px;
+  color: rgb(255, 255, 255);
+  margin-top: 4px;
+}
+
+.incident-trend-chart-content {
+  height: 260px;
+  color: rgb(255, 255, 255)
+}
