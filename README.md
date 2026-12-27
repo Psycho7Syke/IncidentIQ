@@ -72,19 +72,19 @@ The application focuses on reusable React components, centralized state manageme
 
 ### Dashboard
 
-![IncidentIQ Dashboard](screenshots/dashboard.png)
+![IncidentIQ Dashboard](screenshots/Dashboard.jpg)
 
 ### Incident Management
 
-![Incident Management](screenshots/incidents.png)
+![Incident Management](screenshots/Incidents.jpg)
 
 ### Create Incident
 
-![Create Incident](screenshots/create-incident.png)
+![Create Incident](screenshots/Create_Incident.jpg)
 
 ### Delete Confirmation
 
-![Delete Incident Confirmation](screenshots/delete-confirmation.png)
+![Delete Incident Confirmation](screenshots/Delete_Confirmation.jpg)
 
 ---
 
@@ -113,3 +113,172 @@ incidentiq/
 │   │   │
 │   │   ├── dashboard/
 │   │   │   ├── DashboardMetrics/
+│   │   │   ├── DashboardServiceHealth/
+│   │   │   ├── IncidentTrendChart/
+│   │   │   ├── PriorityDistribution/
+│   │   │   └── RecentIncidents/
+│   │   │
+│   │   ├── incidents/
+│   │   │   ├── DeleteIncidentDialog/
+│   │   │   ├── IncidentFilters/
+│   │   │   ├── IncidentForm/
+│   │   │   ├── IncidentMetrics/
+│   │   │   └── IncidentTable/
+│   │   │
+│   │   └── layout/
+│   │       ├── AppLayout/
+│   │       ├── Header/
+│   │       └── Sidebar/
+│   │
+│   ├── context/
+│   │   ├── IncidentContext.js
+│   │   └── IncidentContext.jsx
+│   │
+│   ├── data/
+│   │   ├── dashboardData.js
+│   │   ├── incidentsData.js
+│   │   └── servicesData.js
+│   │
+│   ├── hooks/
+│   │   └── useIncidents.js
+│   │
+│   ├── pages/
+│   │   ├── Dashboard/
+│   │   ├── Incidents/
+│   │   ├── IncidentDetails/
+│   │   ├── Services/
+│   │   └── Analytics/
+│   │
+│   ├── styles/
+│   │   ├── variables.css
+│   │   ├── global.css
+│   │   └── components.css
+│   │
+│   ├── utils/
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── incidents.png
+│   ├── create-incident.png
+│   └── delete-confirmation.png
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+---
+
+## Installation and Setup
+
+Follow these steps to run IncidentIQ locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd incidentiq
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+### 5. Create a production build
+
+```bash
+npm run build
+```
+
+---
+
+## Application Architecture
+
+IncidentIQ follows a component-based architecture to keep the application organized and maintainable.
+
+### Component-Based Architecture
+
+The user interface is divided into reusable components, with separate responsibilities for layout, dashboard sections, incident management, and common UI elements.
+
+### React Context API
+
+The Context API is used for centralized incident state management.
+
+The `IncidentProvider` manages incident data and provides functions to:
+
+- Add incidents.
+- Update incidents.
+- Delete incidents.
+- Add timeline updates.
+
+The custom `useIncidents` hook provides convenient access to the shared context.
+
+### React Router
+
+React Router DOM handles navigation between the application pages and provides a shared application layout.
+
+### Data Visualization
+
+Recharts is used to create dashboard charts for incident trends and priority distribution.
+
+---
+
+## Data Management
+
+The current version uses predefined mock data stored in JavaScript files.
+
+React Context API and `useState` manage application data during runtime.
+
+**Current limitations:**
+
+- No backend API integration.
+- No database connection.
+- No user authentication.
+- Data changes are not persisted after a browser refresh.
+- Dashboard trend chart currently uses illustrative sample data.
+
+This version is a frontend prototype focused on React functionality and user interface development.
+
+---
+
+## Future Improvements
+
+The following improvements are planned for future versions:
+
+- Complete incident details page.
+- Incident activity timeline and status history.
+- Advanced service health management.
+- Analytics and reporting dashboard.
+- Backend API integration.
+- Database integration.
+- User authentication and role-based access control.
+- Persistent incident data.
+
